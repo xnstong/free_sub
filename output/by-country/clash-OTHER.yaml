@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.149.244
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,46 +19,44 @@ proxies:
       Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 104.21.52.198
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: gemini.mrparazit.dev
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 172.67.203.93
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  server: 8.6.112.4
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: gemini.mrparazit.dev
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: cloudzy.tvbs747.eu.cc
+  server: 104.19.9.47
   port: 443
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cloudzy.tvbs747.eu.cc
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vless
+    path: /tyxyws
     headers:
-      Host: cloudzy.tvbs747.eu.cc
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
